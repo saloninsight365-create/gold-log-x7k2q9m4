@@ -60,6 +60,22 @@
           "src": "methods/kirei-1127-1h.jpg",
           "alt": "きれいな形（11/27・1時間足）",
           "caption": "1時間足"
+        },
+        {
+          "src": "methods/long-1130-1m.jpg",
+          "alt": "きれいな形（11/30・1分足）",
+          "caption": "1分足",
+          "label": "押しが止まって、長い陽線で反発（11/30・小さい足から順に：1分 → 2分 → 5分）"
+        },
+        {
+          "src": "methods/long-1130-2m.jpg",
+          "alt": "きれいな形（11/30・2分足）",
+          "caption": "2分足"
+        },
+        {
+          "src": "methods/long-1130-5m.jpg",
+          "alt": "きれいな形（11/30・5分足）",
+          "caption": "5分足"
         }
       ],
       "sections": []
