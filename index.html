@@ -198,7 +198,7 @@ body { margin: 0; background: #ffffff; }
     <p class="lx-note">MT5の決済済み履歴を、貼った順に記録しています。時刻はMT5の表示どおりです。</p>
   </header>
 
-  <nav class="sn-toc" aria-label="目次"><b>目次</b><ul><li><a href="#review-card">振り返りノート</a></li><li><a href="#calendar-card">カレンダー</a></li><li><a href="#curve-card">累計損益の推移</a></li><li><a href="#daily-card">日別の損益</a></li><li><a href="#side-card">買い・売り別の成績</a></li><li><a href="#lot-card">ロット別の成績</a></li><li><a href="#lotref-card">ロット別の早見表</a></li><li><a href="#trades-card">取引一覧</a></li></ul></nav>
+  <nav class="sn-toc" aria-label="目次"><b>目次</b><ul><li><a href="#surge-rule">急騰した時の対処法</a></li><li><a href="#review-card">振り返りノート</a></li><li><a href="#calendar-card">カレンダー</a></li><li><a href="#curve-card">累計損益の推移</a></li><li><a href="#daily-card">日別の損益</a></li><li><a href="#side-card">買い・売り別の成績</a></li><li><a href="#lot-card">ロット別の成績</a></li><li><a href="#lotref-card">ロット別の早見表</a></li><li><a href="#trades-card">取引一覧</a></li></ul></nav>
 
   <section class="lx-hero" id="hero" aria-label="いまの成績">
     <div class="lx-hero-top">
@@ -249,6 +249,15 @@ body { margin: 0; background: #ffffff; }
       <div class="lx-tile-value" data-draw="val" data-fmt="signed" data-source="summary" data-row="0" data-field="worst">—</div>
       <div class="lx-tile-sub">いちばん大きく負けた1回（負け <b data-draw="val" data-fmt="int" data-source="summary" data-row="0" data-field="losses">—</b> 回）</div>
     </div>
+  </section>
+
+  <section id="surge-rule" aria-label="急騰した時の対処法" style="margin:14px 0;border:4px solid #d97706;background:#fff7d6;border-radius:14px;padding:14px 16px;color:#111827;line-height:1.75">
+    <h2 style="margin:0 0 8px;font-size:1.3rem;color:#b45309">⚠ 急騰した時の対処法</h2>
+    <p style="margin:0 0 8px;font-size:1.15rem"><b><u>急騰して、下位足（1分足など）でエントリーできる状態のとき、上位足の200の「下向き」は無視する。</u></b></p>
+    <p style="margin:0 0 8px;font-size:1.05rem">1時間足以上で下落基調のとき、1分足などで急騰した場合、<b>必ず上位足は下落基調</b>にある。だから上位足の200は下向きで、真上にある。これを理由にすると、絶対に取れなくなる。</p>
+    <p style="margin:0 0 8px;font-size:1.15rem"><b style="color:#c01735">対処：上位足の200の真下では、エントリーを控える　OR　ロットを下げる。</b></p>
+    <p style="margin:0 0 8px;font-size:1.15rem"><b style="color:#0a7a45">上位足で200を上抜けしてきたら、追加でエントリー。</b></p>
+    <p style="margin:0;font-size:.95rem"><a href="before.html#s2" style="font-weight:700;color:#3730a3">▶ 前と後の写真を見る（トレード前に見ること・項目2）</a></p>
   </section>
 
   <section class="lx-card" id="review-card" aria-label="振り返りノート">
