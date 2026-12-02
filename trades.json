@@ -1273,5 +1273,35 @@
   "symbol": "XAUUSD",
   "opened_at": "2026-12-02 03:44:06",
   "closed_at": "2026-12-02 04:11:05"
+ },
+ {
+  "ticket": "5291059897",
+  "date": "2026-12-02",
+  "time": "07:08",
+  "hold_min": 11.2,
+  "side": "売り",
+  "lots": 0.05,
+  "open_price": 3602.42,
+  "close_price": 3602.57,
+  "move": -0.15,
+  "profit": -0.75,
+  "symbol": "XAUUSD",
+  "opened_at": "2026-12-02 06:57:32",
+  "closed_at": "2026-12-02 07:08:47"
+ },
+ {
+  "ticket": "5291296001",
+  "date": "2026-12-02",
+  "time": "16:18",
+  "hold_min": 30.9,
+  "side": "売り",
+  "lots": 0.04,
+  "open_price": 3672.8,
+  "close_price": 3653.63,
+  "move": 19.17,
+  "profit": 76.66,
+  "symbol": "XAUUSD",
+  "opened_at": "2026-12-02 15:47:07",
+  "closed_at": "2026-12-02 16:18:03"
  }
 ]
