@@ -1097,8 +1097,8 @@ dash.draw('review_list', (el) => {
   const byTicket = new Map(tr.status === 'ok' ? tr.data.map((t) => [t.ticket, t]) : []);
   const groups = [
     { key: 'sample', h: 'きれいな形の見本', sub: '入るのは、この形のときだけです。' },
-    { key: 'big', h: '損失が大きかった取引（−$100以上）', sub: '損失が大きい順です。' },
-    { key: 'small', h: '小さい負け・大事な学び', sub: '金額は小さくても、ルールにつながる負けです。' },
+    { key: 'big', h: '損失が大きかった取引（−$100以上）', sub: '日付の新しい順です。' },
+    { key: 'small', h: '小さい負け・大事な学び', sub: '金額は小さくても、ルールにつながる負けです。日付の新しい順です。' },
   ];
   const wraps = new Map();
   for (const gr of groups) {
