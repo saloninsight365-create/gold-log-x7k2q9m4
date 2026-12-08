@@ -1438,5 +1438,20 @@
   "symbol": "XAUUSD",
   "opened_at": "2026-12-04 10:54:26",
   "closed_at": "2026-12-04 10:56:37"
+ },
+ {
+  "ticket": "5294167182",
+  "date": "2026-12-08",
+  "time": "02:25",
+  "hold_min": 22.1,
+  "side": "買い",
+  "lots": 0.2,
+  "open_price": 3782.68,
+  "close_price": 3777.21,
+  "move": -5.47,
+  "profit": -109.4,
+  "symbol": "XAUUSD",
+  "opened_at": "2026-12-08 02:02:57",
+  "closed_at": "2026-12-08 02:25:06"
  }
 ]
