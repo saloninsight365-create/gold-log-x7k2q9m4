@@ -269,6 +269,27 @@
      "src": "methods/long-1130-5m.jpg",
      "alt": "きれいな形（11/30・5分足）",
      "caption": "5分足"
+    },
+    {
+     "src": "reviews/kirei-up-1218-1m.jpg",
+     "alt": "12/18 朝の1分足。左の赤丸から上に伸びた",
+     "caption": "1分足。伸びるのは、こういうところ。上にMAがない時（左の赤丸）。",
+     "label": "上にMAがない時に伸びる（12/18 朝・小さい足から順に：1分 → 2分 → 5分 → 15分）"
+    },
+    {
+     "src": "reviews/kirei-up-1218-2m.jpg",
+     "alt": "12/18 朝の2分足",
+     "caption": "2分足"
+    },
+    {
+     "src": "reviews/kirei-up-1218-5m.jpg",
+     "alt": "12/18 朝の5分足",
+     "caption": "5分足"
+    },
+    {
+     "src": "reviews/kirei-up-1218-15m.jpg",
+     "alt": "12/18 朝の15分足",
+     "caption": "15分足"
     }
    ],
    "sections": []
